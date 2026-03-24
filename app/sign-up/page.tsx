@@ -1,12 +1,18 @@
+import { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Sign Up – iSuivi",
+  description: "Sign up to iSuivi today",
+};
 
 export default function SignUp() {
   return (
-    <section className="h-screen flex flex-col justify-center p-4">
-      <h2 className="mb-6 text-center text-dark-custom font-semibold text-2xl">
+    <section className="h-screen flex flex-col justify-center items-center p-4">
+      <h2 className="mb-6 text-dark-custom font-semibold text-2xl">
         Create your Account
       </h2>
-      <div className="flex flex-col justify-center items-center p-6 bg-primary border border-stroke rounded-lg">
+      <div className="w-full sm:max-w-96 flex flex-col justify-center items-center p-6 bg-primary border border-stroke rounded-lg">
         <div className="flex flex-col justify-center items-center mb-15 space-y-1 font-medium">
           <p className="font-medium text-2xl">Apply. Track. Land.</p>
           <p className="text-dark-custom/70 font-medium text-base">
