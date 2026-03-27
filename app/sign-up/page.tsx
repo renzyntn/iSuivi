@@ -8,10 +8,8 @@ export const metadata: Metadata = {
 
 export default function SignUp() {
   return (
-    <section className="h-screen flex flex-col justify-center items-center p-4">
-      <h2 className="mb-6 text-dark-custom font-semibold text-2xl">
-        Create your Account
-      </h2>
+    <section className="h-screen flex flex-col justify-center items-center">
+      <h2 className="mb-6 font-semibold text-2xl">Create your Account</h2>
       <div className="w-full sm:max-w-96 flex flex-col justify-center items-center p-6 bg-primary border border-stroke rounded-lg">
         <div className="flex flex-col justify-center items-center mb-15 space-y-1 font-medium">
           <p className="font-medium text-2xl">Apply. Track. Land.</p>
@@ -23,7 +21,7 @@ export default function SignUp() {
             today.
           </p>
         </div>
-        <form className="w-full flex flex-col space-y-6 text-dark-custom">
+        <form className="w-full flex flex-col space-y-6">
           <div className="space-y-2">
             <label className="block text-sm" htmlFor="email">
               Email
