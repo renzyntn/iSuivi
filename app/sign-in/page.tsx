@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 
 export default function SignIn() {
   return (
-    <section className="h-screen flex flex-col justify-center items-center p-4">
-      <h2 className="mb-6 text-dark-custom font-semibold text-2xl">Sign In</h2>
+    <section className="h-screen flex flex-col justify-center items-center">
+      <h2 className="mb-6 font-semibold text-2xl">Sign In</h2>
       <div className="w-full sm:max-w-96 flex flex-col justify-center items-center p-6 bg-primary border border-stroke rounded-lg">
         <div className="flex flex-col justify-center items-center mb-15 space-y-1 font-medium">
           <p className="font-medium text-2xl">Welcome back</p>
@@ -17,7 +17,7 @@ export default function SignIn() {
             Pick up where you left off.
           </p>
         </div>
-        <form className="w-full flex flex-col space-y-6 text-dark-custom">
+        <form className="w-full flex flex-col space-y-6">
           <div className="space-y-2">
             <label className="block text-sm" htmlFor="email">
               Email
@@ -76,7 +76,7 @@ export default function SignIn() {
           </p>
           <div className="w-full h-px bg-dark-custom/70"></div>
         </div>
-        <button className="w-35 flex justify-center items-center py-1 mb-2 border border-stroke rounded-lg text-dark-custom hover:bg-dark-custom/10 cursor-pointer">
+        <button className="w-35 flex justify-center items-center py-1 mb-2 border border-stroke rounded-lg hover:bg-dark-custom/10 cursor-pointer">
           <span className="flex items-center gap-1 font-medium text-sm">
             <svg
               xmlns="http://www.w3.org/2000/svg"
