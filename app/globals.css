@@ -10,6 +10,7 @@
   --color-green-custom: #00b69b;
   --color-blue-custom: #288ec0;
   --color-yellow-custom: #fec53d;
+  --color-red-custom: #fd5454;
 }
 
 @layer base {
