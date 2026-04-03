@@ -6,6 +6,7 @@
   --color-secondary: #f5f6fa;
   --color-tertiary: #4880ff;
   --color-dark-custom: #202224;
+  --color-dark-custom-secondary: #26292c;
   --color-stroke: #d2d2d2;
   --color-green-custom: #00b69b;
   --color-blue-custom: #288ec0;
@@ -15,6 +16,6 @@
 
 @layer base {
   body {
-    @apply bg-secondary text-dark-custom;
+    @apply bg-secondary dark:bg-dark-custom-secondary text-dark-custom dark:text-primary;
   }
 }
