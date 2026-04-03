@@ -9,12 +9,12 @@ export default function MyApplications() {
   return (
     <>
       <section className="mt-2">
-        <div className="flex flex-col p-4 space-y-4 border border-stroke rounded-lg">
+        <div className="flex flex-col p-4 space-y-4 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
           <div className="flex justify-between items-center mb-4">
             <h2 className="font-semibold text-lg">My Applications</h2>
             <div className="flex justify-center items-center gap-2">
-              <button className="p-2 bg-transparent border border-stroke rounded-lg cursor-pointer">
-                <span className="flex items-center gap-2 text-dark-custom/70">
+              <button className="p-2 bg-transparent border border-stroke dark:border-stroke/40 rounded-lg cursor-pointer">
+                <span className="flex items-center gap-2 text-dark-custom/70 dark:text-primary/70">
                   <p className="text-xs">Filter</p>
                   <svg
                     className="size-4"
@@ -69,7 +69,7 @@ export default function MyApplications() {
           </div>
           <div className="w-full overflow-x-auto rounded-t-lg">
             <table className="w-full overflow-hidden">
-              <thead className="bg-stroke/40">
+              <thead className="bg-stroke/40 dark:bg-dark-custom-secondary">
                 <tr>
                   <th className="p-4 rounded-bl-lg text-left font-medium text-base">
                     Company
@@ -95,7 +95,7 @@ export default function MyApplications() {
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b border-stroke font-normal text-sm">
+                <tr className="border-b border-stroke dark:border-stroke/40 dark:text-primary/80 font-normal text-sm">
                   <td className="p-4">Google</td>
                   <td className="p-4">Junior Software Engineer</td>
                   <td className="hidden md:table-cell p-4">
@@ -109,7 +109,7 @@ export default function MyApplications() {
                     </span>
                   </td>
                   <td className="p-4">
-                    <button className="size-6 cursor-pointer hover:bg-dark-custom/30 rounded-lg">
+                    <button className="size-6 cursor-pointer hover:bg-dark-custom/30 dark:hover:bg-primary/20 rounded-lg">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
@@ -129,7 +129,7 @@ export default function MyApplications() {
               <tfoot>
                 <tr>
                   <td>
-                    <div className="flex items-center gap-1 pt-4 text-dark-custom/70">
+                    <div className="flex items-center gap-1 pt-4 text-dark-custom/70 dark:text-primary">
                       <button className="size-6 rotate-90 cursor-pointer">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"

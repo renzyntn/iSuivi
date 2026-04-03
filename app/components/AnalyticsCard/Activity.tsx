@@ -3,11 +3,11 @@ import Chart from "./Chart/Chart";
 
 export default function Activity() {
   return (
-    <div className="w-full flex flex-col p-4 border border-stroke rounded-lg">
+    <div className="w-full flex flex-col p-4 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
       <div className="flex justify-between items-center mb-4">
         <h2 className="font-semibold text-lg">Activity</h2>
-        <button className="p-2 bg-transparent border border-stroke rounded-lg cursor-pointer">
-          <span className="flex items-center gap-2 text-dark-custom/70">
+        <button className="p-2 bg-transparent border border-stroke dark:border-stroke/40 rounded-lg cursor-pointer">
+          <span className="flex items-center gap-2 text-dark-custom/70 dark:text-primary/70">
             <p className="text-xs">October</p>
             <svg
               className="size-4"

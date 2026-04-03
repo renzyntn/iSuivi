@@ -1,10 +1,10 @@
 export default function AddJobModal() {
   return (
     <div className="fixed inset-0 z-99 flex items-center px-4 bg-dark-custom/70 backdrop-blur-sm">
-      <div className="w-full md:max-w-lg md:mx-auto flex flex-col p-4 md:p-6 bg-primary border border-stroke rounded-lg">
+      <div className="w-full md:max-w-lg md:mx-auto flex flex-col p-4 md:p-6 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
         <div className="flex justify-between items-center mb-6">
           <h2 className="font-semibold text-xl">Add Job</h2>
-          <button className="w-4.5 h-6 text-dark-custom cursor-pointer">
+          <button className="w-4.5 h-6 text-dark-custom dark:text-primary cursor-pointer">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
               <path
                 fill="currentColor"
@@ -19,7 +19,7 @@ export default function AddJobModal() {
               Job Link
             </label>
             <input
-              className="w-full px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-sm"
+              className="w-full px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-sm"
               type="url"
               id="url"
               placeholder="Paste job link here"
@@ -32,7 +32,7 @@ export default function AddJobModal() {
                 Job Title
               </label>
               <input
-                className="w-full px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-sm"
+                className="w-full px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-sm"
                 type="text"
                 id="title"
                 required
@@ -41,7 +41,7 @@ export default function AddJobModal() {
             <div className="space-y-2">
               <label className="block font-medium text-base">Company</label>
               <input
-                className="w-full px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-sm"
+                className="w-full px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-sm"
                 type="text"
                 required
               />
@@ -51,7 +51,7 @@ export default function AddJobModal() {
                 Job Location
               </label>
               <input
-                className="w-full px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-sm"
+                className="w-full px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-sm"
                 type="text"
                 required
               />
@@ -60,7 +60,7 @@ export default function AddJobModal() {
               <label className="block font-medium text-base">
                 Salary Range
               </label>
-              <div className="w-full flex justify-between items-center px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-dark-custom/70">
+              <div className="w-full flex justify-between items-center px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-dark-custom/70 dark:text-primary/70">
                 <p className="text-sm">0 - 10,000</p>
                 <svg
                   className="size-6"
@@ -99,7 +99,7 @@ export default function AddJobModal() {
                 Date Applied
               </label>
               <input
-                className="w-full px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-dark-custom/70 text-sm"
+                className="w-full px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-dark-custom/70 dark:text-primary/70 text-sm"
                 type="date"
                 placeholder="MM/DD/YY"
                 required
@@ -124,7 +124,7 @@ export default function AddJobModal() {
             </div>
             <div className="space-y-2">
               <label className="block font-medium text-base">Status</label>
-              <div className="w-full flex justify-between items-center px-4 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-dark-custom/70">
+              <div className="w-full flex justify-between items-center px-4 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-dark-custom/70">
                 <p className="text-sm">Applied</p>
                 <svg
                   className="size-6"
@@ -145,12 +145,12 @@ export default function AddJobModal() {
           <div className="space-y-2">
             <label className="block font-medium text-base">Job Title</label>
             <textarea
-              className="w-full min-h-15 px-2 py-2 border border-stroke rounded-lg focus:outline-dark-custom/50 text-sm resize-none"
+              className="w-full min-h-15 px-2 py-2 border border-stroke dark:border-stroke/15 rounded-lg focus:outline-dark-custom/50 text-sm resize-none"
               required
             />
           </div>
           <div className="flex justify-end items-center gap-2">
-            <button className="bg-dark-custom hover:bg-dark-custom/80 rounded-lg px-4 py-2 cursor-pointer">
+            <button className="bg-dark-custom dark:bg-stroke/25 hover:bg-dark-custom/80 hover:dark:bg-stroke/10 rounded-lg px-4 py-2 cursor-pointer">
               <p className="text-primary font-medium text-sm">Cancel</p>
             </button>
             <button

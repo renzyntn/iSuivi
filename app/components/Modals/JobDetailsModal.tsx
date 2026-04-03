@@ -1,11 +1,13 @@
 export default function JobDetailsModal() {
   return (
     <div className="fixed inset-0 z-99 flex items-center px-4 bg-dark-custom/70 backdrop-blur-sm">
-      <div className="w-full md:max-w-lg md:mx-auto flex flex-col p-4 md:p-6 bg-primary border border-stroke rounded-lg">
+      <div className="w-full md:max-w-lg md:mx-auto flex flex-col p-4 md:p-6 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
         <div className="flex justify-between items-center mb-2">
-          <h2 className="text-dark-custom/70 text-sm">Amazon</h2>
+          <h2 className="text-dark-custom/70 dark:text-primary/70 text-sm">
+            Amazon
+          </h2>
           <button
-            className="w-4.5 h-6 text-dark-custom cursor-pointer"
+            className="w-4.5 h-6 text-dark-custom dark:text-primary cursor-pointer"
             aria-label="Close job details modal"
           >
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -18,18 +20,22 @@ export default function JobDetailsModal() {
         </div>
         <div className="flex flex-col justify-start space-y-2 mb-4">
           <h3 className="font-medium text-lg">Junior Software Developer</h3>
-          <div className="flex items-center gap-2 text-dark-custom/70">
+          <div className="flex items-center gap-2 text-dark-custom/70 dark:text-primary/70">
             <p className="text-sm">BGC, Taguig</p>
             <p className="text-sm">Full-time</p>
             <p className="text-sm">Hybrid</p>
           </div>
-          <p className="text-dark-custom/70 text-sm">₱20,000 - ₱40,000</p>
+          <p className="text-dark-custom/70 dark:text-primary/70 text-sm">
+            ₱20,000 - ₱40,000
+          </p>
           <div className="flex items-center gap-2">
             <span className="px-3 py-1 bg-blue-custom rounded-lg">
               <p className="text-primary text-sm">Applied</p>
             </span>
-            <p className="text-dark-custom/70 text-sm">Jan. 12, 2026</p>
-            <span className="flex items-center gap-1 text-dark-custom/70">
+            <p className="text-dark-custom/70 dark:text-primary/70 text-sm">
+              Jan. 12, 2026
+            </p>
+            <span className="flex items-center gap-1 text-dark-custom/70 dark:text-primary/70">
               <svg
                 className="w-4.5 h-3.5"
                 xmlns="http://www.w3.org/2000/svg"
@@ -74,8 +80,10 @@ export default function JobDetailsModal() {
               Delete Job Application
             </p>
           </button>
-          <button className="w-full flex justify-center items-center bg-transparent hover:bg-dark-custom/20 rounded-lg cursor-pointer">
-            <p className="py-1.5 text-dark-custom/70 text-sm">Cancel</p>
+          <button className="w-full flex justify-center items-center bg-transparent hover:bg-dark-custom/20 dark:hover:bg-primary/15 rounded-lg cursor-pointer">
+            <p className="py-1.5 text-dark-custom/70 dark:text-primary/70 text-sm">
+              Cancel
+            </p>
           </button>
         </div>
       </div>

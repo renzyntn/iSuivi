@@ -1,9 +1,9 @@
 export default function DeleteJobModal() {
   return (
     <div className="fixed inset-0 z-99 flex items-center px-4 bg-dark-custom/70 backdrop-blur-sm">
-      <div className="w-full md:max-w-96 md:mx-auto flex flex-col p-4 bg-primary border border-stroke rounded-lg">
+      <div className="w-full md:max-w-96 md:mx-auto flex flex-col p-4 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
         <div className="flex justify-end items-center">
-          <button className="w-4.5 h-6 flex justify-center items-center text-dark-custom cursor-pointer">
+          <button className="w-4.5 h-6 flex justify-center items-center text-dark-custom dark:text-primary cursor-pointer">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
               <path
                 fill="currentColor"
@@ -13,7 +13,7 @@ export default function DeleteJobModal() {
           </button>
         </div>
         <div className="flex flex-col justify-center items-center">
-          <span className="size-8 px-2 py-1.5 mb-3 bg-dark-custom/10 rounded-lg text-red-custom">
+          <span className="size-8 px-2 py-1.5 mb-3 bg-dark-custom/10 dark:bg-stroke/20 rounded-lg text-red-custom">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
               <path
                 fill="currentColor"
@@ -22,11 +22,11 @@ export default function DeleteJobModal() {
             </svg>
           </span>
           <h2 className="mb-2 font-medium text-lg">Delete Job Application?</h2>
-          <h3 className="mb-6 text-dark-custom/70 text-sm">
+          <h3 className="mb-6 text-dark-custom/70 dark:text-primary/70 text-sm">
             Are you sure you want to delete this job?
           </h3>
           <div className="w-full flex justify-center items-center gap-4">
-            <button className="w-30 flex justify-center items-center py-1.5 bg-dark-custom hover:bg-dark-custom/80 rounded-lg cursor-pointer">
+            <button className="w-30 flex justify-center items-center py-1.5 bg-dark-custom dark:bg-stroke/20 hover:bg-dark-custom/80 hover:dark:bg-stroke/10 rounded-lg cursor-pointer">
               <p className="text-primary text-sm">Cancel</p>
             </button>
             <button className="w-30 flex justify-center py-1.5 bg-red-custom hover:bg-red-custom/80 rounded-lg cursor-pointer">
