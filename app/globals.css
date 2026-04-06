@@ -3,31 +3,6 @@
 @import "shadcn/tailwind.css";
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
-  --color-primary: #ffffff;
-  --color-secondary: #f5f6fa;
-  --color-tertiary: #4880ff;
-  --color-dark-custom: #202224;
-  --color-dark-custom-secondary: #26292c;
-  --color-stroke: #d2d2d2;
-  --color-green-custom: #00b69b;
-  --color-blue-custom: #288ec0;
-  --color-yellow-custom: #fec53d;
-  --color-red-custom: #fd5454;
-}
-
-@layer base {
-  body {
-    @apply dark:bg-dark-custom-secondary dark:text-primary bg-background text-foreground;
-  }
-  * {
-    @apply border-border outline-ring/50;
-  }
-  html {
-    @apply font-sans;
-  }
-}
-
 @theme inline {
   --font-heading: var(--font-sans);
   --font-sans: var(--font-sans);
@@ -138,4 +113,23 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+}
+
+@theme {
+  --color-primary: #ffffff;
+  --color-secondary: #f5f6fa;
+  --color-tertiary: #4880ff;
+  --color-dark-custom: #202224;
+  --color-dark-custom-secondary: #26292c;
+  --color-stroke: #d2d2d2;
+  --color-green-custom: #00b69b;
+  --color-blue-custom: #288ec0;
+  --color-yellow-custom: #fec53d;
+  --color-red-custom: #fd5454;
+}
+
+@layer base {
+  body {
+    @apply bg-secondary dark:bg-dark-custom-secondary text-dark-custom dark:text-primary;
+  }
 }
