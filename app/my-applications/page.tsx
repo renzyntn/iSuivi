@@ -109,7 +109,10 @@ export default function MyApplications() {
                     </span>
                   </td>
                   <td className="p-4">
-                    <button className="size-6 cursor-pointer hover:bg-dark-custom/30 dark:hover:bg-primary/20 rounded-lg">
+                    <button
+                      className="size-6 cursor-pointer hover:bg-dark-custom/30 dark:hover:bg-primary/20 rounded-lg"
+                      aria-label="Toggle actions"
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
