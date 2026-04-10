@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { ActionMenu } from "../../components/ActionMenu";
 
 export const metadata: Metadata = {
   title: "My Applications – iSuivi",
@@ -109,20 +110,7 @@ export default function MyApplications() {
                     </span>
                   </td>
                   <td className="p-4">
-                    <button className="size-6 cursor-pointer hover:bg-dark-custom/30 dark:hover:bg-primary/20 rounded-lg">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 24"
-                      >
-                        <path
-                          fill="none"
-                          stroke="currentColor"
-                          strokeLinejoin="round"
-                          strokeWidth={3.75}
-                          d="M12.01 12v.01H12V12zm7 0v.01H19V12zm-14 0v.01H5V12z"
-                        ></path>
-                      </svg>
-                    </button>
+                    <ActionMenu />
                   </td>
                 </tr>
               </tbody>

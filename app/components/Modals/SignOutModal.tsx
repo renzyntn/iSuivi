@@ -3,7 +3,10 @@ export default function SignOutModal() {
     <div className="fixed inset-0 z-99 flex items-center px-4 bg-dark-custom/70 backdrop-blur-sm">
       <div className="w-full md:max-w-96 md:mx-auto flex flex-col p-4 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
         <div className="flex justify-end items-center">
-          <button className="w-4.5 h-6 flex justify-center items-center text-dark-custom dark:text-primary cursor-pointer">
+          <button
+            className="w-4.5 h-6 flex justify-center items-center text-dark-custom dark:text-primary cursor-pointer"
+            aria-label="Close sign out modal"
+          >
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
               <path
                 fill="currentColor"

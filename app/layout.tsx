@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import { Poppins, Geist } from "next/font/google";
 import "./globals.css";
+import { cn } from "@/lib/utils";
 
-import Header from "./components/Header";
+const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -19,11 +20,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${poppins.className}`}>
-      <body>
-        <Header />
-        <main className="p-4">{children}</main>
-      </body>
+    <html
+      lang="en"
+      className={cn(poppins.className, "font-sans", geist.variable)}
+    >
+      <body>{children}</body>
     </html>
   );
 }

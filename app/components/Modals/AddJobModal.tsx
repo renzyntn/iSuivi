@@ -4,7 +4,10 @@ export default function AddJobModal() {
       <div className="w-full md:max-w-lg md:mx-auto flex flex-col p-4 md:p-6 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
         <div className="flex justify-between items-center mb-6">
           <h2 className="font-semibold text-xl">Add Job</h2>
-          <button className="w-4.5 h-6 text-dark-custom dark:text-primary cursor-pointer">
+          <button
+            className="w-4.5 h-6 text-dark-custom dark:text-primary cursor-pointer"
+            aria-label="Close add job modal"
+          >
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
               <path
                 fill="currentColor"
