@@ -1,6 +1,6 @@
 export default function Applications() {
   return (
-    <div className="w-full md:max-w-65 relative flex flex-col p-4 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
+    <div className="w-full relative flex flex-col p-4 bg-primary dark:bg-dark-custom border border-stroke dark:border-stroke/15 rounded-lg">
       <div className="absolute right-4 p-4.5 bg-blue-custom rounded-lg text-primary">
         <svg
           className="size-6"
